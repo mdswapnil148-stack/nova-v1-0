@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>NOVA v1.0 — Web Demo</title>
+  <link rel="stylesheet" href="./style.css">
+  <script type="module" src="./demo.js"></script>
+</head>
+<body>
+  <aside>
+    <div class="brand"><span class="mark">N</span><div><strong>NOVA</strong><small>PERSONAL ASSISTANT</small></div></div>
+    <div class="side-foot"><i></i> NOVA v1.0 · Web demo</div>
+  </aside>
+  <main>
+    <header><span><i class="header-dot"></i> NOVA OS / WEB DEMO</span><span id="clock"></span></header>
+    <div class="content">
+      <section class="hero hud-stage" aria-label="NOVA core visualization">
+        <div class="hud-grid" aria-hidden="true"></div>
+        <div class="hud-top"><span><i></i> NOVA CORE</span><span>INTERFACE / 01</span></div>
+        <div class="hud-center">
+          <div class="hud-side hud-left" aria-hidden="true"><span>CORE STATUS</span><strong>ONLINE</strong><div class="hud-bars"></div><small>WEB DEMO</small></div>
+          <div class="core-visual" aria-hidden="true"><canvas id="coreCanvas"></canvas><div class="core-glow"></div><div class="core-symbol">N</div></div>
+          <div class="hud-side hud-right" aria-hidden="true"><span>VOICE CHANNEL</span><strong id="hudVoice">READY</strong><div class="hud-wave" id="hudWave"></div><small>BROWSER VOICE</small></div>
+        </div>
+        <div class="hud-bottom"><div><div class="eyebrow">PERSONAL INTELLIGENT ASSISTANT</div><h1>NOVA Core</h1></div><div class="status"><i></i> <b id="coreState">System ready</b></div></div>
+      </section>
+      <section class="panel workspace" style="margin-top:18px">
+        <div class="eyebrow">INTERACTIVE PREVIEW</div><h2>Talk to NOVA</h2>
+        <p class="hint">This web demo uses preset replies and your browser's speech synthesis. Desktop actions and local AI are available in the desktop project.</p>
+        <div class="messages" id="messages" aria-live="polite"><div class="bubble"><small>NOVA</small>Hello. How can I help you today?</div></div>
+        <form id="demoForm" class="stack">
+          <label>Message<input name="message" required maxlength="500" placeholder="Try 'help' or 'time'"></label>
+          <div class="row"><button class="primary" type="submit">Send</button><button id="testVoice" type="button">Test voice</button><button id="toggleVoice" type="button">Voice: off</button></div>
+        </form>
+      </section>
+    </div>
+  </main>
+</body>
+</html>
