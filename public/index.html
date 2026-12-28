@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>NOVA v1.0 — Personal Assistant</title>
+  <link rel="stylesheet" href="/style.css">
+  <script type="module" src="/app.js"></script>
+</head>
+<body>
+  <aside>
+    <div class="brand"><span class="mark">N</span><div><strong>NOVA</strong><small>PERSONAL ASSISTANT</small></div></div>
+    <nav aria-label="Workspace">
+      <button data-view="chat" class="selected">◉ <span>Assistant</span></button>
+      <button data-view="actions">⌘ <span>Quick actions</span></button>
+      <button data-view="files">▤ <span>File manager</span></button>
+      <button data-view="memory">◇ <span>Memory</span></button>
+      <button data-view="reminders">◷ <span>Reminders</span></button>
+      <button data-view="search">◎ <span>Web search</span></button>
+      <button data-view="settings">⚙ <span>Settings</span></button>
+    </nav>
+    <div class="side-foot"><i></i> NOVA v1.0 · Local workspace</div>
+  </aside>
+  <main>
+    <header><span><i class="header-dot"></i> NOVA OS <em>/</em> <b id="crumb">ASSISTANT</b></span><span class="header-time" id="clock"></span></header>
+    <div class="content">
+      <section class="hero hud-stage" aria-label="NOVA core visualization">
+        <div class="hud-grid" aria-hidden="true"></div>
+        <div class="hud-top"><span><i></i> NOVA CORE</span><span>INTERFACE / 01</span></div>
+        <div class="hud-center">
+          <div class="hud-side hud-left" aria-hidden="true"><span>CORE STATUS</span><strong>ONLINE</strong><div class="hud-bars"></div><small>LOCAL PROCESSING</small></div>
+          <div class="core-visual" aria-hidden="true"><canvas id="coreCanvas"></canvas><div class="core-glow"></div><div class="core-symbol">N</div></div>
+          <div class="hud-side hud-right" aria-hidden="true"><span>VOICE CHANNEL</span><strong id="hudVoice">READY</strong><div class="hud-wave" id="hudWave"></div><small>PIPELINE / PIPER</small></div>
+        </div>
+        <div class="hud-bottom"><div><div class="eyebrow">PERSONAL INTELLIGENT ASSISTANT</div><h1>NOVA Core</h1></div><div class="status"><i></i> <b id="coreState">System ready</b> <span id="mode">· Offline commands</span></div></div>
+      </section>
+      <div class="layout">
+        <section class="panel workspace"><div id="view"></div></section>
+        <section class="panel monitor"><div class="eyebrow">LIVE TELEMETRY</div><h2>System monitor</h2>
+          <div class="metric"><span>CPU</span><b id="cpu">—</b><div><em id="cpuBar"></em></div></div>
+          <div class="metric"><span>Memory</span><b id="ram">—</b><div><em id="ramBar"></em></div></div>
+          <div class="metric"><span>Free disk</span><b id="disk">—</b></div>
+        </section>
+      </div>
+    </div>
+  </main>
+  <div id="notice" role="status"></div>
+</body>
+</html>
